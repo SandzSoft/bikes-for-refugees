@@ -158,15 +158,32 @@ p {
   background: var(--orange-dark);
 }
 
+.learn_more {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding: 10px;
+}
+
 
 /* Article */
 
 .article {
   margin-bottom: 1rem;
   display: flex;
-  flex-direction: row;
   border: 1px solid grey;
   padding: 10px;
+}
+
+/* Section 1 */
+.article-row {
+  flex-direction: row;
+}
+
+/* Section 2 */
+.article-column {
+  flex-direction: column;
 }
 
 .article__title {
