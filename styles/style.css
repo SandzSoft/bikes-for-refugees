@@ -131,16 +131,24 @@ p {
 .hero {
   background-image: url("../images/header-bike.jpg");
   background-color: var(--grey-light);
+  padding: 2rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+  
 }
 
 .hero h1 {
   margin-bottom: 1rem;
   font-size: 2.5rem;
+  color: white;
 }
 
 .hero p {
   font-size: 1.2rem;
   margin-bottom: 2rem;
+  color: white;
 }
 
 
@@ -181,7 +189,7 @@ p {
 .article {
   margin-bottom: 1rem;
   display: flex;
-  border: 1px solid grey;
+  border: 1px solid #DED7D7;
   padding: 10px;
 }
 
