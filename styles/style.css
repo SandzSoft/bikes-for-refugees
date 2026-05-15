@@ -22,6 +22,9 @@ button {
   font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
   color: var(--grey-dark);
   font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
 }
 
 h1,h2,h3,h4,h5,h6 {
@@ -95,8 +98,14 @@ p {
 
 /* Buttons */
 
-  /* INSERT BUTTON STYLES HERE */
+.button_red {
+  background-color: #D62B2B;
+  color: white;
+}
 
+.button_orange {
+  color: #D62B2B;
+}
 
 /* Content */
 
@@ -179,6 +188,7 @@ p {
 /* Section 1 */
 .article-row {
   flex-direction: row;
+  gap: 10px;;
 }
 
 /* Section 2 */
