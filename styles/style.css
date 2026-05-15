@@ -163,6 +163,10 @@ p {
 
 .article {
   margin-bottom: 1rem;
+  display: flex;
+  flex-direction: row;
+  border: 1px solid grey;
+  padding: 10px;
 }
 
 .article__title {
