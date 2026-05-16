@@ -14,10 +14,6 @@
  }
 
 body {
-  margin: 0;
-}
-
-body {
   font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
   color: var(--grey-dark);
   font-size: 1rem;
@@ -107,7 +103,7 @@ p {
   color: white;
 }
 
-.button_orange {
+.button_outline  {
   color: #D62B2B;
 }
 
@@ -179,7 +175,7 @@ p {
   background: var(--orange-dark);
 }
 
-.learn_more {
+.learn-more-container {
   margin-bottom: 1rem;
   display: flex;
   flex-direction: row;
