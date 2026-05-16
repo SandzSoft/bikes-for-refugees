@@ -17,14 +17,18 @@ body {
   margin: 0;
 }
 
-body,
-button {
+body {
   font-family: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
   color: var(--grey-dark);
   font-size: 1rem;
+  margin: 0;
+}
+
+button {
+  font: inherit;
   border: none;
   border-radius: 5px;
-  padding: 5px;
+  padding: 0.5rem;
 }
 
 h1,h2,h3,h4,h5,h6 {
@@ -147,7 +151,7 @@ p {
 
 .hero p {
   font-size: 1.2rem;
-  margin-bottom: 2rem;
+  margin-bottom: 8rem;
   color: white;
 }
 
