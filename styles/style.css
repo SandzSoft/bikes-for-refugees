@@ -20,12 +20,7 @@ body {
   margin: 0;
 }
 
-button {
-  font: inherit;
-  border: none;
-  border-radius: 5px;
-  padding: 0.5rem;
-}
+
 
 h1,h2,h3,h4,h5,h6 {
   margin-top: 0;
@@ -102,28 +97,35 @@ p {
 
 /* Buttons */
 
+button {
+  font: inherit;
+  border: none;
+  border-radius: 5px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
 .button_red {
   background-color: #D62B2B;
   color: white;
 }
 
 .button_outline  {
+  background-color: white;
   color: #D62B2B;
-}
-
-.button_red:hover {
-  background: rgb(85, 210, 85);
-  color: black;
-  cursor: pointer; 
-  font-weight: 700;
   
 }
 
+.button_red:hover {
+  background: white;
+  color: #D62B2B;
+  border: 1px solid #D62B2B;
+}
+
 .button_outline:hover {
-  background: rgb(85, 210, 85);
-  color: black;
-  cursor: pointer; 
-  font-weight: 700;
+   color: #D62B2B;
+  background: transparent;
+  border: 1px solid #D62B2B;
 }
 
 /* Content */
